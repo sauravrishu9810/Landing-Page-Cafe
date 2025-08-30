@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:sans-serif;
+}
+
+body{
+    
+    background: url("Assets/cofee.jpg");
+    background-size:cover;
+    height: 100vh;
+}
+
+
+header{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    background-color: rgb(38, 38, 45);
+    height:100px;
+    width:100%;
+    padding:18px 20px;
+    background: none;
+
+}
+
+.cofee-shop{
+    font-size: 20px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.cofee-shop:hover{
+    color: brown;
+    cursor:pointer;
+}
+
+.nav-bar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-bar a {
+    padding:18px 20px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    margin-right: 50px;
+    color: black;
+}
+
+
+.nav-bar a:hover{
+    color: brown;
+    cursor:pointer;
+}
+
+.section{
+    display: flex;
+    justify-content:flex-end;
+    align-items: center;
+    height: 70vh;
+    padding: 0 10%;
+    margin-left: 800px;
+    text-align: center;
+}
+
+.inner-body{
+    max-width: 800px;
+    
+}
+
+.inner-body h1{
+    font-size: 30px;
+    color: brown;
+    padding-block: 20px;
+    
+}
+
+.inner-body h3{
+    font-size: 20px;
+    color: rgb(27, 23, 23);    
+}
+
+.inner-body p{
+    font-size: 15px;
+    line-height: 1.4;
+    padding-block-start: 10px;
+}
+
+.inner-body .connect{
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+    align-items: center;
+}
+
+
+.connect a{
+    color: black;
+    font-size: 15px;
+    font-weight:600;
+    text-decoration: none;
+    margin-inline: 20px;
+    background-color: aquamarine;
+    padding: 10px 18px;
+    border:1px solid black;
+    border-radius: 10px;
+    background: none;
+    transition: 0.3s;
+    margin-top: 30px;
+}
+
+.connect a:hover{
+    background-color: brown;
+    transform: scale(1.2);
+
+}
+
+.footer{
+    position: fixed;
+    bottom:50px;
+}
+
+.footer .social{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom:30px;
+    left:1080px;
+    top:1px;
+}
+
+.social i {
+  width: 35px;              /* same width */
+  height: 35px;             /* same height */
+  line-height: 35px;        /* centers icon vertically */
+  text-align: center;       /* centers icon horizontally */
+  background-color: rgb(0, 0, 0);
+  border-radius: 50%;       /* makes it a circle */
+  color: #c9b377;
+  font-size: 15px;          /* icon size */
+  margin-inline: 12px;      /* space between icons */
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 2px solid #060606;    /* border around circle */
+
+}
+
+.social i:hover {
+  background-color: brown; 
+  transform: scale(1.2);
+  text-shadow: 0px 0px 10px #444a4b;
+}
+
+
+
+
+
+
+
